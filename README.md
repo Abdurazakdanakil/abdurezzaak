@@ -1,29 +1,11 @@
-# Hi, I'm Abdurezak Mohammed 👋
+# Abdurezak Mohammed - Portfolio
 
-🎓 IT Graduate | Samara University (2025)  
-📍 Based in Berahle, Afar, Ethiopia  
-💻 Flutter | React | Node.js | Python | QGIS  
-🌍 Languages: English | Amharic | Tigrinya | Afar (Native)
+Personal portfolio website of Abdurezak Mohammed — Full-Stack Developer, GIS Specialist, and IT Professional based in Afar, Ethiopia.
 
-## 🔥 Featured Projects
-
-### [Berahle Wereda Official Website](https://berahleresources.com/)
-Full-stack website for Berahle Wereda with:
-- Interactive Leaflet map
-- Tourism & services portal
-- Responsive design
-- **Tech:** JavaScript, HTML, CSS
-
-### [Community Resource Portal](https://skill-weaver--abdurezzaak.replit.app/)
-- React + Firebase
-- Content management system
-
-### [Mobile Job Platform](https://skill-weaver--abdurezzaak.replit.app/)
-- Flutter + Dart + Firebase
-- Mobile-first job application system
-
-## 📫 Contact Me
-- 📧 Email: abdurezzaak@gmail.com
-- 💼 LinkedIn: [linkedin.com/in/abdurezak-mohammed-478954372](https://linkedin.com/in/abdurezak-mohammed-478954372)
-- 🌐 Portfolio: [skill-weaver--abdurezzaak.replit.app](https://skill-weaver--abdurezzaak.replit.app/)
-- 💻 Fiverr: [fiverr.com/abdurazzaak](https://fiverr.com/abdurazzaak)
+## 📬 Contact & Social Links
+- **Email:** abdurezzaak@gmail.com
+- **GitHub:** [github.com/abdurezak-dev](https://github.com/abdurezak-dev)
+- **LinkedIn:** [linkedin.com/in/abdurezzaak](https://linkedin.com/in/abdurezzaak)
+- **Telegram:** [t.me/abdurezzaak](https://t.me/abdurezzaak)
+- **TikTok:** [tiktok.com/@abdurezzaak](https://tiktok.com/@abdurezzaak)
+- **Facebook:** [facebook.com/share/1DdwKUsLgQ/](https://facebook.com/share/1DdwKUsLgQ/)
